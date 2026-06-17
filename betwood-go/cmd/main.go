@@ -29,6 +29,10 @@ func main() {
 		w.Write([]byte(`{"status":"ok"}`))
 	}).Methods("GET")
 
+	// Servir arquivos estáticos do frontend React
+	fs := http.FileServer(http.Dir("static"))
+	r.PathPrefix("/").Handler(fs)
+
 	// Configura servidor
 	port := os.Getenv("PORT")
 	if port == "" {

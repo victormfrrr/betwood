@@ -1,41 +1,27 @@
 ```
 # Dependencies
-vendor/
+node_modules/
 
-# Binaries
-*.exe
-*.dll
-*.so
-*.a
-*.o
-*.obj
-*.out
-
-# Build artifacts
-bin/
-obj/
-
-# Environment
-.env
-.env.local
-.env.*
+# Build outputs
+dist/
+build/
+target/
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
+# Environment variables
+.env
+.env.local
+*.env.*
 
-# Editors
+# IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# OS
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -60,4 +46,5 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
 ```
